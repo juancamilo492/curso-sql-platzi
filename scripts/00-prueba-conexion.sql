@@ -1,0 +1,1 @@
+SELECT * FROM peliculas LIMIT 5;
